@@ -1,0 +1,1 @@
+Hey, i needed a way to remeber all my passwords soo i thought it would be bright to create my own password manager `it's crearly a great idea to put every single password depending from one and only one password`
