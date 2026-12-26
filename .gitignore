@@ -1,0 +1,12 @@
+build/
+
+*.o
+*.exe
+*.so
+*.out
+
+core
+*.dSYM/
+
+.vscode/
+Thumbs.db
